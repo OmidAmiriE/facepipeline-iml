@@ -19,22 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-Third-Party Dependencies & Model Licenses
--------------------------------------------------------------------------------
-This MIT license applies solely to the original source code in this repository.
-External libraries, pretrained models, datasets, and optional tools used by
-this pipeline are NOT bundled and remain subject to their respective licenses,
-several of which include research-only or non-commercial terms:
-
-- MediaPipe Face Landmarker (Google)        - Apache-2.0
-- SpeechBrain / wav2vec 2.0 IEMOCAP         - Apache-2.0 / MIT (IEMOCAP data: research)
-- OpenAI Whisper & stable-ts                - MIT
-- openSMILE (audEERING)                     - Open-source / Research license (commercial use restricted)
-- HSEmotion (AffectNet weights)             - Apache-2.0 (AffectNet dataset: non-commercial research)
-- OpenFace 2.2 (optional)                   - Non-commercial academic research license
-- Rhubarb Lip Sync (optional)               - MIT
-- NRC VAD Lexicon (optional, external file) - Research-only (non-redistributable)
-- VADER Sentiment                           - MIT
-- RAVDESS screenshot in docs/images/        - CC BY-NC-SA 4.0 (Livingstone & Russo, 2018)

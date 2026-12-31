@@ -208,4 +208,4 @@ If you build on this work, please cite:
 
 The source code in this repository is released under the **MIT License** — see [LICENSE](LICENSE).
 
-External libraries, pretrained models, and optional tools (MediaPipe, SpeechBrain/IEMOCAP, Whisper, openSMILE, HSEmotion/AffectNet, OpenFace, Rhubarb Lip Sync, NRC VAD Lexicon, VADER) are downloaded separately and remain governed by their own licenses (several carry research-only or non-commercial restrictions). Please review [LICENSE](LICENSE) before commercial deployment.
+External libraries, pretrained models, and optional tools (MediaPipe, SpeechBrain/IEMOCAP, Whisper, openSMILE, HSEmotion/AffectNet, OpenFace, Rhubarb Lip Sync, NRC VAD Lexicon, VADER) are downloaded separately and remain governed by their own licenses (several carry research-only or non-commercial restrictions). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) before commercial deployment.
