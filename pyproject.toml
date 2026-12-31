@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "facepipeline"
+version = "0.1.0"
+description = "Interactive machine learning pipeline for personalized speech-driven 3D facial animation"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10,<3.12"
+authors = [
+    { name = "Omid Amiri" }
+]
+keywords = [
+    "interactive-machine-learning",
+    "facial-animation",
+    "speech-to-face",
+    "blendshapes",
+    "arkit",
+    "creative-robotics",
+    "imitation-learning",
+    "affective-computing",
+]
+
+[project.scripts]
+facepipeline-panel = "facepipeline.panel.enrollment_panel:main"
+
+[tool.setuptools.packages.find]
+include = ["facepipeline*"]

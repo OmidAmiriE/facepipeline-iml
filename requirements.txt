@@ -1,0 +1,59 @@
+# Full dependencies for enrollment, analysis, training, live inference, and the exhibition app.
+# Tested on Python 3.10 and 3.11 (Windows 10/11).
+#
+# Tip: install the CPU-only PyTorch wheel first if you don't need CUDA:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+
+# Core capture, audio, and numerics
+numpy
+scipy
+opencv-python
+sounddevice
+soundfile
+pillow
+matplotlib
+
+# Deep learning runtime
+torch
+torchaudio
+
+# Face tracking (51 ARKit blendshapes + head pose)
+mediapipe
+
+# Speech emotion recognition (SpeechBrain wav2vec2 IEMOCAP)
+speechbrain
+huggingface_hub>=0.34,<1.0  # SpeechBrain 1.x compatibility
+transformers>=4.40,<4.58    # wav2vec2 compatibility with huggingface_hub <1.0
+
+# Speech-to-text with word-level timestamps
+openai-whisper
+stable-ts
+
+# Acoustic voice features (eGeMAPS 25 LLDs)
+opensmile
+
+# Text emotion fallback (used when no NRC VAD Lexicon path is configured)
+vaderSentiment
+
+# Face emotion recognition (enrollment only; hsemotion requires timm 0.9.x)
+hsemotion
+timm>=0.9,<0.10
+
+# Personalized emotion and face regressors (KNN / Gaussian Process)
+scikit-learn==1.7.2
+joblib
+
+# 3D clay head preview (OpenGL; falls back to software renderer if unavailable)
+moderngl
+
+# Pitch-preserving playback speed in the enrollment panel
+audiotsm
+
+# --- External / Optional (not pip-installable) ---
+# - ffmpeg / ffprobe on PATH: required for Whisper, audio extraction, and video timing sync.
+# - OpenFace 2.2 (optional): FeatureExtraction.exe for FACS Action Unit curves.
+# - Rhubarb Lip Sync (optional): rhubarb executable for post-process mouth viseme mixing.
+# - NRC VAD Lexicon (optional): request from http://saifmohammad.com/WebPages/nrc-vad.html
+#   (non-redistributable research lexicon); VADER is used automatically otherwise.
+# - Blender (`bpy`): required only for standalone scripts under blender_tools/.

@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Machine-local configuration and runtime logs
+settings.json
+exhibition/exhibit_settings.json
+exhibition/visitor_counts.json
+exhibition/exhibit_log.txt
+*.log
+.env
+
+# Recordings, edits, and exhibition visitor data (private / large)
+recordings/
+edits/
+exhibition/recordings/
+exhibition/test_run/
+**/*.npz
+_window_tmp_*.wav
+
+# Pretrained caches and trained user models (download or train locally)
+wav2vec2_checkpoints/
+models/*.joblib
+*.task
+*.pt
+*.pth
+*.onnx
+
+# Large media, archives, and 3D assets (avoid redistributing licensed meshes/videos)
+assets/*.glb
+assets/*.fbx
+*.mp4
+*.avi
+*.mov
+*.wav
+*.flv
+*.zip
+*.rar
+
+# Personal/office scratch files & OS cruft
+~$*
+*.bak*
+*.swp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,23 @@
+# Minimal dependencies for running inference / live voice-to-face playback
+# with an already-trained .joblib model (skips Whisper, MediaPipe, HSEmotion, VADER).
+#
+# Install PyTorch CPU wheels first if you don't need CUDA:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements-inference.txt
+
+numpy
+scipy
+opencv-python
+sounddevice
+soundfile
+pillow
+torch
+torchaudio
+speechbrain
+huggingface_hub>=0.34,<1.0
+transformers>=4.40,<4.58
+opensmile
+scikit-learn==1.7.2
+joblib
+moderngl
+audiotsm
